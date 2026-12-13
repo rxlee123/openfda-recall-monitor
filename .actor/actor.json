@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "openfda-recall-monitor",
+  "title": "OpenFDA Food, Drug & Device Recall Monitor",
+  "description": "Track FDA food, drug and device recalls by severity, firm, location and report date. Export product details, affected lots, reasons, distribution and source links for QA and compliance reviews.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

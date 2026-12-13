@@ -1,0 +1,70 @@
+{
+  "title": "Search FDA recalls",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "categories": {
+      "title": "Categories",
+      "description": "Use food, drug or device. Select at least one.",
+      "editor": "stringList",
+      "type": "array",
+      "default": [
+        "food",
+        "drug",
+        "device"
+      ]
+    },
+    "query": {
+      "title": "Search phrase",
+      "description": "Search the product description, recall reason or recalling firm.",
+      "editor": "textfield",
+      "type": "string",
+      "maxLength": 200
+    },
+    "classifications": {
+      "title": "Classifications",
+      "description": "Enter Class I, Class II or Class III. Leave empty for all.",
+      "editor": "stringList",
+      "type": "array"
+    },
+    "status": {
+      "title": "Recall status",
+      "description": "Filter by FDA recall status.",
+      "editor": "select",
+      "type": "string",
+      "enum": [
+        "Ongoing",
+        "Completed",
+        "Terminated"
+      ]
+    },
+    "state": {
+      "title": "State",
+      "description": "Two-letter code for the recalling firm, e.g. CA.",
+      "editor": "textfield",
+      "type": "string"
+    },
+    "reportDateAfter": {
+      "title": "Reported on or after",
+      "description": "Inclusive date in YYYY-MM-DD format.",
+      "editor": "textfield",
+      "type": "string"
+    },
+    "reportDateBefore": {
+      "title": "Reported on or before",
+      "description": "Inclusive date in YYYY-MM-DD format.",
+      "editor": "textfield",
+      "type": "string"
+    },
+    "maxResults": {
+      "title": "Maximum results",
+      "description": "Combined limit across categories, newest reports first.",
+      "editor": "number",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 25
+    }
+  },
+  "required": []
+}

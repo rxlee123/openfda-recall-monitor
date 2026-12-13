@@ -1,0 +1,122 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "recalls": {
+      "title": "FDA recalls",
+      "transformation": {
+        "fields": [
+          "category",
+          "report_date",
+          "recall_number",
+          "event_id",
+          "classification",
+          "status",
+          "recalling_firm",
+          "city",
+          "state",
+          "country",
+          "product_description",
+          "reason_for_recall",
+          "code_info",
+          "product_quantity",
+          "distribution_pattern",
+          "voluntary_mandated",
+          "initial_firm_notification",
+          "recall_initiation_date",
+          "center_classification_date",
+          "termination_date",
+          "source_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "category": {
+            "label": "Category",
+            "format": "text"
+          },
+          "report_date": {
+            "label": "Report date",
+            "format": "text"
+          },
+          "recall_number": {
+            "label": "Recall number",
+            "format": "text"
+          },
+          "event_id": {
+            "label": "Event id",
+            "format": "text"
+          },
+          "classification": {
+            "label": "Classification",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "recalling_firm": {
+            "label": "Recalling firm",
+            "format": "text"
+          },
+          "city": {
+            "label": "City",
+            "format": "text"
+          },
+          "state": {
+            "label": "State",
+            "format": "text"
+          },
+          "country": {
+            "label": "Country",
+            "format": "text"
+          },
+          "product_description": {
+            "label": "Product description",
+            "format": "text"
+          },
+          "reason_for_recall": {
+            "label": "Reason for recall",
+            "format": "text"
+          },
+          "code_info": {
+            "label": "Code info",
+            "format": "text"
+          },
+          "product_quantity": {
+            "label": "Product quantity",
+            "format": "text"
+          },
+          "distribution_pattern": {
+            "label": "Distribution pattern",
+            "format": "text"
+          },
+          "voluntary_mandated": {
+            "label": "Voluntary mandated",
+            "format": "text"
+          },
+          "initial_firm_notification": {
+            "label": "Initial firm notification",
+            "format": "text"
+          },
+          "recall_initiation_date": {
+            "label": "Recall initiation date",
+            "format": "text"
+          },
+          "center_classification_date": {
+            "label": "Center classification date",
+            "format": "text"
+          },
+          "termination_date": {
+            "label": "Termination date",
+            "format": "text"
+          },
+          "source_url": {
+            "label": "Source url",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
