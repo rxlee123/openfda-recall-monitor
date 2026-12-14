@@ -3,6 +3,9 @@
 **[Run Live on Apify Store](https://apify.com/rannyx/openfda-recall-monitor)**
 
 [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
+
+Use the [Apify PPE cost calculator](https://rxlee123.github.io/tools/apify-ppe-roi-calculator.html) to estimate monthly fees from recall records per run and your schedule.
+
 Search official US FDA food, drug and medical-device enforcement reports, returning clean structured records for supply-chain QA, retail checks, compliance research and AI-agent workflows. No FDA API key, account or scraping is required.
 
 ## Input example
