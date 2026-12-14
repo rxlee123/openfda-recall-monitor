@@ -2,6 +2,7 @@
 
 **[Run Live on Apify Store](https://apify.com/rannyx/openfda-recall-monitor)**
 
+[apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
 Search official US FDA food, drug and medical-device enforcement reports, returning clean structured records for supply-chain QA, retail checks, compliance research and AI-agent workflows. No FDA API key, account or scraping is required.
 
 ## Input example
@@ -75,6 +76,3 @@ MIT licensed source. No API tokens are included or required for local FDA querie
 
 
 Project site: https://rxlee123.github.io/
-
-
-- Technical Gist #21: [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
