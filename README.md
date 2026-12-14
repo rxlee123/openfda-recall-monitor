@@ -1,5 +1,7 @@
 # OpenFDA Food, Drug & Device Recall Monitor
 
+**[Run Live on Apify Store](https://apify.com/rannyx/openfda-recall-monitor)**
+
 Search official US FDA food, drug and medical-device enforcement reports, returning clean structured records for supply-chain QA, retail checks, compliance research and AI-agent workflows. No FDA API key, account or scraping is required.
 
 ## Input example
@@ -49,7 +51,7 @@ FDA data may lag announcements or change after ingestion. Check the [openFDA ter
 
 ## Pricing
 
-The intended Apify Store price is **$0.003 per returned recall** (`recall-found`), once publication/pricing is approved. The Actor currently remains private and unpriced. The local pricing file is a proposal, not a deployed plan. Charging activates only on Apify when the active pricing model is `PAY_PER_EVENT`; otherwise every result is pushed without a charge call. A capped PPE run stops before returning uncharged records. Idempotency keys include the recall category, number and event ID. Ordinary platform execution costs may apply separately under your plan. No claim is made of free platform compute.
+The Apify Store price is **$0.003 per returned recall** (`recall-found`). Check the Store listing for current rates rather than the local pricing file. Charging activates only on Apify when the active pricing model is `PAY_PER_EVENT`; otherwise every result is pushed without a charge call. A capped PPE run stops before returning uncharged records. Idempotency keys include the recall category, number and event ID. Ordinary platform execution costs may apply separately under your plan. No claim is made of free platform compute.
 
 ## Run locally
 
